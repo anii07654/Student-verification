@@ -1,0 +1,4 @@
+node_modules/
+.env
+.DS_Store
+# uploads/  # Keeping uploads for now as the user might want the demo files
